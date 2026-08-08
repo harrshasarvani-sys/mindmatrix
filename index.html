@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindMatrix — Personalized Learning Apps for Your Child</title>
+<meta name="description" content="MindMatrix creates personalized AI-powered learning experiences designed around your child's interests, goals, and unique way of learning.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="MindMatrix — Personalized Learning Apps for Your Child">
+<meta property="og:description" content="MindMatrix creates personalized AI-powered learning experiences designed around your child's interests, goals, and unique way of learning.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/mindmatrix-logo.png">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MindMatrix — Personalized Learning Apps for Your Child">
+<meta name="twitter:description" content="MindMatrix creates personalized AI-powered learning experiences designed around your child's interests, goals, and unique way of learning.">
+
+<link rel="icon" type="image/png" href="assets/mindmatrix-logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom cursor (desktop only) -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- Grain overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Skip link -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#top" class="nav-logo" aria-label="MindMatrix home">
+      <img src="assets/mindmatrix-logo.png" alt="MindMatrix, powered by Rifinity AI Dynamics">
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#top">Home</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#experience">Experience</a>
+      <a href="#why-mindmatrix">Why MindMatrix</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <a href="#discovery-call" class="btn btn-primary nav-cta">Book a Discovery Call <span class="arrow">→</span></a>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#top">Home</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#experience">Experience</a>
+    <a href="#why-mindmatrix">Why MindMatrix</a>
+    <a href="#faq">FAQ</a>
+    <a href="#discovery-call" class="btn btn-primary">Book a Discovery Call →</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <video class="hero-video" autoplay muted loop playsinline poster="assets/mindmatrix-logo.png" id="hero-video">
+      <source src="assets/hero-video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-fallback" id="hero-fallback">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <svg class="constellation" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+        <g class="const-lines"></g>
+        <g class="const-dots"></g>
+      </svg>
+    </div>
+    <div class="hero-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow reveal">The Future of Personalized Learning</p>
+    <h1 class="hero-headline">
+      <span class="line reveal">Every Child Learns Differently.</span>
+      <span class="line line-strong reveal">Why Should Their Learning App Be the Same?</span>
+    </h1>
+    <p class="hero-desc reveal">MindMatrix creates personalized AI-powered learning experiences designed around your child's interests, goals, and unique way of learning.</p>
+
+    <div class="hero-ctas reveal">
+      <a href="#discovery-call" class="btn btn-primary btn-lg">Book a Discovery Call <span class="arrow">→</span></a>
+      <a href="#the-problem" class="btn btn-ghost btn-lg">Explore MindMatrix <span class="arrow arrow-down">↓</span></a>
+    </div>
+
+    <div class="trust-indicators reveal">
+      <span>Personalized</span><span class="dot">•</span>
+      <span>Interactive</span><span class="dot">•</span>
+      <span>AI-Powered</span><span class="dot">•</span>
+      <span>Child-Friendly</span>
+    </div>
+  </div>
+
+  <div class="hero-mockup reveal" aria-hidden="true">
+    <div class="mockup-card">
+      <div class="mockup-header">
+        <span class="mockup-greeting">Welcome, Aarav 👋</span>
+        <span class="mockup-sub">Your Learning Journey</span>
+      </div>
+      <div class="mockup-progress">
+        <div class="progress-row">
+          <div class="progress-label"><span>Mathematics</span><span>82%</span></div>
+          <div class="progress-track"><div class="progress-fill" data-fill="82"></div></div>
+        </div>
+        <div class="progress-row">
+          <div class="progress-label"><span>Science</span><span>76%</span></div>
+          <div class="progress-track"><div class="progress-fill" data-fill="76"></div></div>
+        </div>
+      </div>
+      <div class="mockup-mission">
+        <span class="mission-tag">Creative Project · Today's Mission</span>
+        <p>Build a model of the solar system</p>
+      </div>
+      <div class="mockup-tutor">
+        <span class="tutor-dot"></span>
+        <span>AI Tutor — "Ask me anything."</span>
+      </div>
+    </div>
+
+    <div class="floating-card fc-1">
+      <span class="fc-label">Today's Goal</span>
+      <span class="fc-value">3 Missions</span>
+    </div>
+    <div class="floating-card fc-2">
+      <span class="fc-label">Learning Streak</span>
+      <span class="fc-value">🔥 7 Days</span>
+    </div>
+    <div class="floating-card fc-3">
+      <span class="fc-label">Current Interest</span>
+      <span class="fc-value">Space 🚀</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE PROBLEM ============ -->
+<section class="section problem" id="the-problem">
+  <div class="container">
+    <p class="eyebrow reveal">The Problem</p>
+    <h2 class="section-headline reveal">Every Child Is Unique.</h2>
+    <p class="section-lead reveal">But traditional learning often isn't.</p>
+
+    <div class="compare reveal">
+      <div class="compare-col compare-old">
+        <span class="compare-tag">Traditional Learning</span>
+        <ul>
+          <li>One-size-fits-all</li>
+          <li>Fixed content</li>
+          <li>Same pace, for every child</li>
+          <li>Limited personalization</li>
+        </ul>
+      </div>
+      <div class="compare-divider" aria-hidden="true">
+        <span class="infinity-mark">∞</span>
+      </div>
+      <div class="compare-col compare-new">
+        <span class="compare-tag">MindMatrix</span>
+        <ul>
+          <li>Personalized</li>
+          <li>Adaptive</li>
+          <li>Interactive</li>
+          <li>Built around the child</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MEET MINDMATRIX ============ -->
+<section class="section meet" id="meet">
+  <div class="container">
+    <p class="eyebrow reveal">Meet MindMatrix</p>
+    <h2 class="section-headline reveal">A Learning Experience Designed Around What Makes Your Child Curious.</h2>
+    <p class="section-body reveal">MindMatrix combines AI, personalization, interactive experiences, creativity, and educational content to create a learning journey that feels uniquely theirs — built for one child at a time, not a classroom of thousands.</p>
+
+    <div class="flow reveal" role="img" aria-label="Flow diagram: Child leads to Interests, leads to AI, leads to Personalized Experience, leads to Learning, leads to Growth, which loops back to the Child">
+      <div class="flow-node"><span class="flow-icon">🧒</span><span>Child</span></div>
+      <div class="flow-line"></div>
+      <div class="flow-node"><span class="flow-icon">✨</span><span>Interests</span></div>
+      <div class="flow-line"></div>
+      <div class="flow-node"><span class="flow-icon">🧠</span><span>AI</span></div>
+      <div class="flow-line"></div>
+      <div class="flow-node"><span class="flow-icon">🎯</span><span>Personalized Experience</span></div>
+      <div class="flow-line"></div>
+      <div class="flow-node"><span class="flow-icon">📚</span><span>Learning</span></div>
+      <div class="flow-line"></div>
+      <div class="flow-node flow-node-end"><span class="flow-icon">🌱</span><span>Growth</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section how-it-works" id="how-it-works">
+  <div class="container">
+    <p class="eyebrow reveal">How It Works</p>
+    <h2 class="section-headline reveal">From First Conversation to Their Own Learning World.</h2>
+
+    <div class="timeline">
+      <div class="timeline-track" aria-hidden="true"><div class="timeline-progress"></div></div>
+
+      <div class="timeline-step reveal">
+        <span class="step-num">01</span>
+        <h3>Discover</h3>
+        <p class="step-quote">"We learn about your child."</p>
+        <ul class="step-tags">
+          <li>Age</li><li>Grade</li><li>Interests</li><li>Subjects</li><li>Goals</li>
+        </ul>
+      </div>
+
+      <div class="timeline-step reveal">
+        <span class="step-num">02</span>
+        <h3>Design</h3>
+        <p class="step-quote">"We design the experience around them."</p>
+      </div>
+
+      <div class="timeline-step reveal">
+        <span class="step-num">03</span>
+        <h3>Build</h3>
+        <p class="step-quote">"We create their personalized learning app."</p>
+      </div>
+
+      <div class="timeline-step reveal">
+        <span class="step-num">04</span>
+        <h3>Learn</h3>
+        <p class="step-quote">"They explore, practice, create, and discover."</p>
+      </div>
+
+      <div class="timeline-step reveal">
+        <span class="step-num">05</span>
+        <h3>Grow</h3>
+        <p class="step-quote">"The experience evolves with them."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEARNING WORLDS ============ -->
+<section class="section worlds" id="experience">
+  <div class="container">
+    <p class="eyebrow reveal">Learning Worlds</p>
+    <h2 class="section-headline reveal">What Could Your Child's Learning World Look Like?</h2>
+    <p class="section-lead reveal">Their interests become their learning adventure.</p>
+
+    <div class="world-grid">
+      <article class="world-card reveal" style="--accent:#4A7FFF">
+        <div class="world-visual">
+          <span class="world-glyph">🪐</span>
+          <div class="world-app-ui">
+            <span class="wui-title">Mission 01</span>
+            <div class="wui-bar"><div style="width:64%"></div></div>
+          </div>
+        </div>
+        <span class="world-cat">Space Academy</span>
+        <p>Explore planets, stars, galaxies, and the universe through interactive missions.</p>
+      </article>
+
+      <article class="world-card reveal" style="--accent:#8B5CF6">
+        <div class="world-visual">
+          <span class="world-glyph">🧮</span>
+          <div class="world-app-ui">
+            <span class="wui-title">Puzzle 04</span>
+            <div class="wui-bar"><div style="width:80%"></div></div>
+          </div>
+        </div>
+        <span class="world-cat">Math Explorer</span>
+        <p>Turn mathematics into puzzles, challenges, and adventures.</p>
+      </article>
+
+      <article class="world-card reveal" style="--accent:#F5B942">
+        <div class="world-visual">
+          <span class="world-glyph">📖</span>
+          <div class="world-app-ui">
+            <span class="wui-title">Chapter 02</span>
+            <div class="wui-bar"><div style="width:45%"></div></div>
+          </div>
+        </div>
+        <span class="world-cat">StoryLab</span>
+        <p>Build reading, imagination, and storytelling skills.</p>
+      </article>
+
+      <article class="world-card reveal" style="--accent:#4A7FFF">
+        <div class="world-visual">
+          <span class="world-glyph">💻</span>
+          <div class="world-app-ui">
+            <span class="wui-title">Level 03</span>
+            <div class="wui-bar"><div style="width:58%"></div></div>
+          </div>
+        </div>
+        <span class="world-cat">Python Quest</span>
+        <p>Learn programming through interactive challenges.</p>
+      </article>
+
+      <article class="world-card reveal" style="--accent:#8B5CF6">
+        <div class="world-visual">
+          <span class="world-glyph">🏛️</span>
+          <div class="world-app-ui">
+            <span class="wui-title">Era 01</span>
+            <div class="wui-bar"><div style="width:70%"></div></div>
+          </div>
+        </div>
+        <span class="world-cat">History World</span>
+        <p>Explore history through immersive experiences.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY MINDMATRIX ============ -->
+<section class="section why" id="why-mindmatrix">
+  <div class="container">
+    <p class="eyebrow reveal">Why MindMatrix</p>
+    <h2 class="section-headline reveal">Built Around the Child.</h2>
+
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <span class="why-icon">🎯</span>
+        <h3>Personalized</h3>
+        <p>Learning experiences designed around the individual child.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">🧠</span>
+        <h3>AI-Powered</h3>
+        <p>Intelligent technology helps create engaging learning experiences.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">🕹️</span>
+        <h3>Interactive</h3>
+        <p>Learning becomes exploration rather than repetition.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">🎨</span>
+        <h3>Creative</h3>
+        <p>Children can experiment, create, and discover.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">👪</span>
+        <h3>Parent-Friendly</h3>
+        <p>Parents stay connected to the learning journey.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARENT DASHBOARD ============ -->
+<section class="section parent-dash" id="parent-dashboard">
+  <div class="container split">
+    <div class="split-text">
+      <p class="eyebrow reveal">For Parents</p>
+      <h2 class="section-headline reveal">Built for Parents. Loved by Kids.</h2>
+      <p class="section-body reveal">Parents can understand what their child is learning, where they're progressing, and what they're curious about.</p>
+    </div>
+
+    <div class="dash-mockup reveal">
+      <div class="dash-ring-wrap">
+        <svg class="dash-ring" viewBox="0 0 160 160" role="img" aria-label="Weekly learning progress: 82 percent">
+          <circle class="ring-bg" cx="80" cy="80" r="70"></circle>
+          <circle class="ring-fg" cx="80" cy="80" r="70" data-pct="82"></circle>
+        </svg>
+        <div class="ring-center">
+          <span class="ring-num">82%</span>
+          <span class="ring-label">Weekly Learning</span>
+        </div>
+      </div>
+
+      <div class="dash-stats">
+        <div class="dash-stat">
+          <span class="dash-stat-label">Learning Time</span>
+          <span class="dash-stat-value">4h 32m</span>
+        </div>
+        <div class="dash-stat">
+          <span class="dash-stat-label">Activities Completed</span>
+          <span class="dash-stat-value">24</span>
+        </div>
+        <div class="dash-stat">
+          <span class="dash-stat-label">Strongest Area</span>
+          <span class="dash-stat-value">Science</span>
+        </div>
+        <div class="dash-stat">
+          <span class="dash-stat-label">Current Interest</span>
+          <span class="dash-stat-value">Space</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CINEMATIC VIDEO ============ -->
+<section class="section cinematic" id="cinematic">
+  <div class="container">
+    <p class="eyebrow reveal">Watch</p>
+    <h2 class="section-headline reveal">See the MindMatrix Difference.</h2>
+  </div>
+
+  <div class="cine-player reveal">
+    <video id="cine-video" muted loop playsinline poster="assets/mindmatrix-logo.png">
+      <source src="assets/hero-video.mp4" type="video/mp4">
+    </video>
+    <div class="cine-fallback" id="cine-fallback">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+    </div>
+    <div class="cine-overlay">
+      <p class="cine-caption">"Learning should adapt to the child."</p>
+    </div>
+    <div class="cine-controls">
+      <button id="cine-play" aria-label="Play video">▶</button>
+      <button id="cine-mute" aria-label="Unmute video">🔇</button>
+      <button id="cine-full" aria-label="Fullscreen">⛶</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST ============ -->
+<section class="section trust">
+  <div class="container">
+    <p class="eyebrow reveal">Trust &amp; Safety</p>
+    <h2 class="section-headline reveal">Designed With Parents in Mind.</h2>
+
+    <div class="trust-grid">
+      <div class="trust-card reveal"><span>👦</span><h3>Child-Friendly</h3></div>
+      <div class="trust-card reveal"><span>🎓</span><h3>Age-Appropriate</h3></div>
+      <div class="trust-card reveal"><span>👁️</span><h3>Parent Visibility</h3></div>
+      <div class="trust-card reveal"><span>🔒</span><h3>Privacy-Conscious</h3></div>
+      <div class="trust-card reveal"><span>⚖️</span><h3>Responsible AI</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <p class="eyebrow reveal">Built for Families</p>
+    <h2 class="section-headline reveal">What Families Might Say.</h2>
+    <p class="section-lead reveal" style="font-size:1rem;opacity:.6">Placeholder testimonials — ready to be replaced with real family stories.</p>
+
+    <div class="testimonial-grid">
+      <blockquote class="testimonial-card reveal">
+        <p>"My child actually asks to learn now."</p>
+        <cite>Parent of a Grade 4 Student <span class="placeholder-tag">Placeholder</span></cite>
+      </blockquote>
+      <blockquote class="testimonial-card reveal">
+        <p>"It feels like the experience was created specifically for my daughter."</p>
+        <cite>Parent of a Grade 6 Student <span class="placeholder-tag">Placeholder</span></cite>
+      </blockquote>
+      <blockquote class="testimonial-card reveal">
+        <p>"The personalization makes learning much more engaging."</p>
+        <cite>Parent of a Grade 8 Student <span class="placeholder-tag">Placeholder</span></cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DISCOVERY CALL ============ -->
+<section class="section discovery" id="discovery-call">
+  <div class="container">
+    <p class="eyebrow reveal">Book a Discovery Call</p>
+    <h2 class="section-headline reveal">Let's Build Your Child's Learning World.</h2>
+    <p class="section-lead reveal">Tell us about your child's interests, goals, and learning journey. Let's explore what MindMatrix can create for them.</p>
+    <p class="section-body reveal">Choose a convenient time for a conversation about your child's personalized learning experience.</p>
+    <p class="no-pressure reveal">No pressure. Just a conversation about what's possible.</p>
+
+    <div class="cal-embed-wrap reveal">
+      <div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-mindmatrix-call"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section faq" id="faq">
+  <div class="container container-narrow">
+    <p class="eyebrow reveal">FAQ</p>
+    <h2 class="section-headline reveal">Questions Parents Ask.</h2>
+
+    <div class="accordion">
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>What is MindMatrix?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>MindMatrix creates personalized, AI-powered learning apps and experiences designed around your child's interests, goals, age, grade, and learning journey.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>How does personalization work?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>We start with a Discovery Call to understand your child's age, grade, interests, and goals. From there, we design and build a learning experience shaped entirely around them.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>What ages is MindMatrix designed for?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>MindMatrix is designed for school-aged children across a range of grades. During your Discovery Call, we'll tailor the experience to your child's specific age and stage.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Can parents choose what their child learns?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>Yes. Parents are closely involved in shaping subjects, goals, and focus areas, while MindMatrix designs the experience around your child's interests.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Is MindMatrix AI-powered?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>Yes. MindMatrix uses AI to help personalize content, pacing, and interactions within each child's learning app.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Can children learn multiple subjects?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>Yes. A MindMatrix learning app can be designed to cover multiple subjects, all connected to your child's interests and goals.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>How does the Discovery Call work?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>It's a relaxed conversation about your child — their interests, goals, and learning style — so we can understand what a personalized experience could look like for them.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>How much does a personalized learning experience cost?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>Pricing depends on the scope of the experience we design together. We'll walk through options that fit your child's needs during the Discovery Call.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="section final-cta">
+  <div class="floating-objects" aria-hidden="true">
+    <span>✦</span><span>🧠</span><span>✧</span><span>🚀</span><span>∞</span><span>✦</span>
+  </div>
+  <div class="container">
+    <h2 class="final-headline reveal">
+      <span class="line">Your Child.</span>
+      <span class="line">Their Interests.</span>
+      <span class="line line-strong">Their Learning World.</span>
+    </h2>
+    <p class="section-lead reveal">Let's create something designed around what makes your child unique.</p>
+    <div class="hero-ctas reveal">
+      <a href="#discovery-call" class="btn btn-primary btn-lg">Book a Discovery Call <span class="arrow">→</span></a>
+      <a href="#experience" class="btn btn-ghost btn-lg">Explore MindMatrix</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="assets/mindmatrix-logo.png" alt="MindMatrix, powered by Rifinity AI Dynamics">
+      <p>Custom Learning Apps, Designed for Your Child.</p>
+    </div>
+
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#top">Home</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#experience">Experience</a>
+      <a href="#why-mindmatrix">Why MindMatrix</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="footer-cta">
+      <a href="#discovery-call" class="btn btn-primary">Book a Discovery Call</a>
+      <a href="mailto:harrshasarvani@gmail.com" class="footer-email">harrshasarvani@gmail.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 MindMatrix. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function (C, A, L) {
+  let p = function (a, ar) { a.q.push(ar); };
+  let d = C.document;
+  C.Cal = C.Cal || function () {
+    let cal = C.Cal;
+    let ar = arguments;
+    if (!cal.loaded) {
+      cal.ns = {};
+      cal.q = cal.q || [];
+      d.head.appendChild(d.createElement("script")).src = A;
+      cal.loaded = true;
+    }
+    if (ar[0] === L) {
+      const api = function () { p(api, arguments); };
+      const namespace = ar[1];
+      api.q = api.q || [];
+      if (typeof namespace === "string") {
+        cal.ns[namespace] = cal.ns[namespace] || api;
+        p(cal.ns[namespace], ar);
+        p(cal, ["initNamespace", namespace]);
+      } else {
+        p(cal, ar);
+      }
+      return;
+    }
+    p(cal, ar);
+  };
+})(window, "https://app.cal.com/embed/embed.js", "init");
+
+Cal("init", "mindmatrix-call", { origin: "https://app.cal.com" });
+Cal.config = Cal.config || {};
+Cal.config.forwardQueryParams = true;
+
+Cal.ns["mindmatrix-call"]("inline", {
+  elementOrSelector: "#my-cal-inline-mindmatrix-call",
+  config: {
+    layout: "month_view",
+    useSlotsViewOnSmallScreen: "true"
+  },
+  calLink: "harrsha/mindmatrix-call"
+});
+
+Cal.ns["mindmatrix-call"]("ui", {
+  cssVarsPerTheme: {
+    light: { "cal-brand": "#000000" }
+  },
+  hideEventTypeDetails: false,
+  layout: "month_view"
+});
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
